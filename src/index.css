@@ -1,3 +1,72 @@
+/* ==== THEME VARIABLES ==== */
+:root {
+  /* text */
+  --text-primary: #111827;
+  --text-body: #374151;
+  --text-muted: #6b7280;
+  --text-disabled: #9ca3af;
+
+  /* surfaces */
+  --bg: #f9fafc;
+  --panel: #ffffff;
+  --panel-border: #e5e7eb;
+  --panel-soft-border: #eef2f7;
+
+  /* brand */
+  --brand: #000000;      /* primary pill buttons */
+  --brand-text: #ffffff;
+
+  /* navbar */
+  --nav-bg: rgba(255,255,255,0.85);
+  --nav-border: #e5e7eb;
+  --nav-text: #111827;
+
+  /* accents */
+  --link: #2563eb;
+  --shadow-1: 0 4px 14px rgba(16,24,40,.06);
+  --shadow-2: 0 10px 24px rgba(16,24,40,.10);
+}
+
+/* DARK THEME OVERRIDES */
+[data-theme="dark"] {
+  --text-primary: #e5e7eb;
+  --text-body: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-disabled: #64748b;
+
+  --bg: #0b1220;                 /* page bg */
+  --panel: #0f172a;              /* cards / panels */
+  --panel-border: #1f2937;
+  --panel-soft-border: #263244;
+
+  --brand: #e5e7eb;
+  --brand-text: #0b1220;
+
+  --nav-bg: rgba(15,23,42,0.7);
+  --nav-border: #263244;
+  --nav-text: #e5e7eb;
+
+  --link: #93c5fd;
+  --shadow-1: 0 4px 14px rgba(0,0,0,.45);
+  --shadow-2: 0 10px 24px rgba(0,0,0,.55);
+}
+
+/* Apply to page */
+html, body {
+  background: var(--bg);
+  color: var(--text-body);
+}
+
+/* Make your existing sections pick up variables */
+.section {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  box-shadow: var(--shadow-1);
+}
+.App-link { color: var(--link); }
+
+
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -11,3 +80,29 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+:root {
+  --color-primary: #000;        /* primary button background */
+  --color-primary-text: #fff;
+  --color-accent: #95bf47;      /* Shopify green */
+  --color-bg-light: #f9fafc;
+  --color-bg-gradient: linear-gradient(180deg, #c9f3f1 0%, #e3f7f1 50%, #fff 100%);
+  --color-bg-dark: linear-gradient(180deg, #004c3f 0%, #012d2d 100%);
+}
+:root {
+  --text-primary: #111827;   /* main headings, prices */
+  --text-body: #374151;      /* normal paragraph text */
+  --text-muted: #6b7280;     /* metadata, labels */
+  --text-disabled: #9ca3af;  /* disabled buttons, low priority */
+}
+:root {
+  --text-primary: #111827;   /* dark for headings, prices */
+  --text-body: #374151;      /* normal text */
+  --text-muted: #6b7280;     /* metadata, hints */
+  --text-disabled: #9ca3af;  /* disabled / out of stock */
+}
+
+/* Global text hierarchy */
+h1, h2, h3, .price { color: var(--text-primary); }
+p, li { color: var(--text-body); }
+.cart-meta, .brand-category { color: var(--text-muted); }
+.stock.out { color: var(--text-disabled); }

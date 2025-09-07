@@ -1,38 +1,102 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafc; /* Slightly brighter than before */
+}
+
+.app-container {
+  
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f9fafc, #e3e7ee); /* Enhanced gradient */
+  color: #1a1a1a;
+  padding-bottom: 5rem;
+  
+}
+
+.container {
+  
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.section {
+  background: #ffffff;
+  
+  border: 1px solid #f0f0f0; /* Softer border */
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06); /* Slightly deeper shadow */
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+
 .App {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
+/* Optional: Tweak App header if you use it */
 .App-header {
-  background-color: #282c34;
+  background-color: #1a1a1a;
+  color: white;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
 }
 
 .App-link {
-  color: #61dafb;
+  color: #717b8a; /* Updated to more premium blue */
 }
 
 @keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 768px) {
+  .products-container {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  .product-card {
+    border-radius: 6px;
+  }
+
+  .product-image {
+    height: 160px;
+    border-radius: 6px 6px 0 0;
+  }
+
+  .product-name {
+    font-size: 1rem;
+  }
+
+  .product-price {
+    font-size: 0.95rem;
+  }
+
+  .add-to-cart-button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .search-bar-container {
+    padding: 1rem;
+  }
+
+  .search-input {
+    width: 100%;
+    font-size: 1rem;
   }
 }
+
+
+
